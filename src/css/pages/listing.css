@@ -1,0 +1,134 @@
+.search-bar {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.search-bar input,
+.search-bar select {
+  border: 1px solid rgba(137, 154, 183, 0.34);
+  border-radius: var(--radius-md);
+  padding: 0.7rem 0.85rem;
+  background: #fff;
+}
+
+.ngo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.ngo-grid.is-updating {
+  opacity: 0.55;
+  transform: translateY(4px);
+}
+
+.ngo-card {
+  display: grid;
+  gap: var(--space-3);
+  height: 100%;
+}
+
+.ngo-card__cover {
+  width: 100%;
+  height: clamp(120px, 24vw, 152px);
+  border-radius: 0.9rem;
+  overflow: hidden;
+  border: 1px solid rgba(120, 136, 160, 0.22);
+  background:
+    linear-gradient(140deg, rgba(31, 60, 136, 0.14), rgba(18, 178, 200, 0.16)),
+    linear-gradient(180deg, #f7faff, #eef3f8);
+}
+
+.ngo-card__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow), filter var(--transition-fast);
+}
+
+.ngo-card__header {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.ngo-card__logo {
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 0.9rem;
+  display: grid;
+  place-items: center;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+  color: var(--primary-strong);
+  background: linear-gradient(145deg, #edf3ff, #dbe7ff);
+  border: 1px solid rgba(45, 107, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.ngo-card__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.72rem;
+}
+
+.ngo-card__title {
+  margin: 0;
+  line-height: 1.25;
+}
+
+.ngo-card__desc {
+  color: #324561;
+  line-height: 1.55;
+  font-size: var(--font-size-sm);
+  margin: 0;
+}
+
+.ngo-card__location {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.ngo-card .btn {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
+
+.ngo-card:hover .ngo-card__logo {
+  transform: translateY(-1px);
+  transition: transform var(--transition), box-shadow var(--transition);
+  box-shadow: 0 8px 18px rgba(45, 107, 255, 0.24);
+}
+
+.ngo-card:hover .ngo-card__cover img {
+  transform: scale(1.03);
+  filter: saturate(1.05);
+}
+
+@media (min-width: 700px) {
+  .search-bar {
+    grid-template-columns: minmax(0, 1fr) 200px 200px;
+  }
+
+  .ngo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .ngo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ngo-card .btn {
+    width: auto;
+  }
+}

@@ -1,0 +1,131 @@
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding-bottom: 2.5rem;
+  animation: pageFadeIn var(--transition-slow) var(--ease-standard);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: var(--border);
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.brand {
+  font-weight: var(--font-weight-bold);
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  color: var(--primary-strong);
+}
+
+.nav {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.nav__link {
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  color: var(--muted);
+  transition: var(--transition);
+}
+
+.nav__link:hover,
+.nav__link.active {
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.hero {
+  padding: 2rem 0 1rem;
+}
+
+.hero__panel {
+  background-image:
+    var(--gradient-hero-surface),
+    url('/public/assets/images/hero-texture.svg');
+  background-size: cover, cover;
+  background-position: center, center;
+  border: var(--border);
+  box-shadow: var(--shadow-soft);
+  border-radius: var(--radius-xl);
+  padding: 1.6rem;
+  overflow: hidden;
+  position: relative;
+  display: grid;
+  gap: var(--space-5);
+}
+
+.hero__content {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--font-size-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: var(--font-weight-semibold);
+  color: var(--primary-strong);
+  background: rgba(255, 255, 255, 0.64);
+  border: 1px solid rgba(31, 60, 136, 0.18);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.62rem;
+}
+
+.hero__panel h1 {
+  margin-bottom: var(--space-2);
+  max-width: 20ch;
+}
+
+.hero__panel p {
+  max-width: 64ch;
+}
+
+.section {
+  margin-top: var(--space-6);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid--cards {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 2.6rem 0 1.4rem;
+  }
+
+  .hero__panel {
+    padding: 2.2rem;
+    gap: var(--space-6);
+  }
+
+  .hero__content .btn-row {
+    margin-top: 0.2rem;
+  }
+}

@@ -1,0 +1,56 @@
+:root {
+  --bg: #f3f5f8;
+  --bg-elevated: #ebf0f5;
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-solid: #ffffff;
+  --text: #14213d;
+  --muted: #5b687d;
+
+  --primary: #1f3c88;
+  --primary-strong: #182f6c;
+  --primary-soft: #e5ecfb;
+  --secondary: #0f8b8d;
+  --secondary-soft: #dff6f7;
+  --accent: #12b2c8;
+  --success: #0ba971;
+  --warning: #c98700;
+  --danger: #cf3f5f;
+
+  --gradient-page: radial-gradient(circle at 10% -15%, #dde6f3 0%, #edf2f7 38%, #f5f7fa 100%);
+  --gradient-page-overlay: linear-gradient(145deg, rgba(31, 60, 136, 0.08), rgba(18, 178, 200, 0.07));
+  --gradient-primary: linear-gradient(135deg, #1f3c88, #2b4ea2);
+  --gradient-secondary: linear-gradient(135deg, #0f8b8d, #12a3b8);
+  --gradient-hero-surface: linear-gradient(120deg, rgba(255, 255, 255, 0.95), rgba(247, 251, 255, 0.88));
+
+  --font-family-base: 'Inter', 'Manrope', 'Segoe UI', Arial, sans-serif;
+  --font-size-xs: 0.78rem;
+  --font-size-sm: 0.88rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.95rem;
+  --font-size-2xl: 2.35rem;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+
+  --radius-md: 0.85rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 12px 34px rgba(20, 33, 61, 0.08);
+  --shadow-card: 0 12px 28px rgba(20, 33, 61, 0.12);
+  --shadow-glow: 0 10px 24px rgba(31, 60, 136, 0.28);
+  --border: 1px solid rgba(151, 168, 196, 0.24);
+  --container: 1120px;
+  --transition: 220ms cubic-bezier(0.2, 0.65, 0.3, 1);
+  --transition-fast: 160ms cubic-bezier(0.2, 0.65, 0.3, 1);
+  --transition-slow: 320ms cubic-bezier(0.2, 0.65, 0.3, 1);
+  --ease-standard: cubic-bezier(0.2, 0.65, 0.3, 1);
+}
