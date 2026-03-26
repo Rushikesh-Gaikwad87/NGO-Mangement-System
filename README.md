@@ -83,3 +83,4 @@ NGO/
 - **Reusable CSS**: design tokens and component-level styles avoid duplication.
 - **Scalable modules**: each feature has independent logic and can be expanded safely.
 - **Dynamic rendering**: UI is generated from demo data and browser storage.
+**Spring boot for**
